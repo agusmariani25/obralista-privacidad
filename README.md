@@ -7,7 +7,8 @@ desarrollador no los recibe ni puede verlos.**
 
 ## Qué datos guarda
 
-- **De tus clientes**, si los cargás: nombre, teléfono, dirección, presupuestos y notas. Ninguno es obligatorio.
+- **De tus clientes**, si los cargás: nombre, teléfono, dirección, presupuestos y notas, también del presupuesto que quedó sin emitir.
+  Ninguno es obligatorio.
 - **De tu negocio:** nombre, dirección, teléfono, logo, productos y precios.
 - **Errores:** si algo falla, el detalle técnico se anota en un archivo. Puede incluir tu nombre de usuario de Windows y ubicaciones de archivos.
 
@@ -26,6 +27,9 @@ La aplicación no tiene publicidad ni estadísticas de uso, y no envía datos po
 - **WhatsApp:** al tocar **Enviar por WhatsApp** y confirmar, se abre un enlace que le pasa a WhatsApp el teléfono del cliente y un
   mensaje con su nombre, el número de presupuesto y el total. Rige la [política de WhatsApp](https://www.whatsapp.com/legal/privacy-policy).
 - **Archivos:** los PDF, los CSV y las copias que guardes o envíes a otro lado.
+- **Segunda carpeta de copias** (desde la versión 3.8): si elegís una, la última copia de seguridad se guarda ahí sola al abrir y al cerrar la aplicación. Si es una
+  carpeta de la nube, como OneDrive o Google Drive, ese servicio recibe la copia y rige su política. Las copias no están cifradas. Se deja de usar
+  desde la pantalla **Copias**.
 
 Si instalás la aplicación desde Microsoft Store, Microsoft puede reunir datos de la instalación y de las fallas según
 [su propia política](https://privacy.microsoft.com/privacystatement).
@@ -33,7 +37,7 @@ Si instalás la aplicación desde Microsoft Store, Microsoft puede reunir datos 
 ## Cómo borrarlos
 
 Los presupuestos se pueden anular, pero no borrar de a uno. Para borrar todo, cerrá la aplicación y eliminá la carpeta `ModuloFormulas`.
-Desinstalar la aplicación no la borra. Las copias que hayas guardado en otro lado se borran aparte.
+Desinstalar la aplicación no la borra. Las copias que hayas guardado en otro lado, incluida la segunda carpeta, se borran aparte.
 
 ## Cambios y contacto
 
